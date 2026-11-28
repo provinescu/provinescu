@@ -1,6 +1,5 @@
 # Provinescu Music and Software Production
 
-> **Provinescu Software Production**
 > 
 > Standalone generative-music applications.
 > 
