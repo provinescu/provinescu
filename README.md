@@ -2,13 +2,8 @@
 
 > **Provinescu Software Production**
 > 
-> Standalone generative-music applications for Macs with Apple silicon.
+> Standalone generative-music applications.
 > 
-> This repository brings together standalone applications designed to organize, transform, generate, and perform with sounds selected by the user.
-
-## Downloads
-The standalone applications are available from the repository's Releases section.
-Download the .zip archive corresponding to the version and edition you want to use.
 
 ## Project philosophy
 
@@ -17,6 +12,3 @@ This is an artistic and software project dedicated to experimental music, genera
 - [GitHub profile](https://github.com/provinescu)
 - [Music on Bandcamp](https://provinescu.bandcamp.com/)
 
-## License
-
-These applications are distributed under the MIT License. See the repository's `LICENSE` file for the full license text.
